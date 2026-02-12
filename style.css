@@ -1,0 +1,303 @@
+. {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins sans-serif;
+
+}
+
+body {
+    background: #5e5858;
+    color: white;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 90%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 80;
+    margin-left: 30px;
+
+
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: 600;
+    color: #00abf0;
+
+
+}
+
+.navbar a {
+    font-size: 22px;
+    color: #00abf0;
+    font: weight 500px;
+    text-decoration:solid red;
+    margin-left: 30px;
+    transition:1s;
+}
+
+.navbar a:hover{
+color:red;
+
+
+}
+
+.Home {
+
+    display: flex;
+    background: url(home.jpg) no-repeat;
+    background-size: contain;
+    background-position: right;
+    height: 100vh;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.Home-content {
+    max-width: 400px;
+}
+
+.Home-content h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #222;
+}
+
+.Home-content h2 {
+    font-size: 26px;
+    color: #00abf0;
+}
+
+.Home-content p {
+    margin-top: 20px;
+    font-size: 18px;
+    color: white;
+    line height: 1.6;
+}
+
+
+.button-box {
+    display: flex;
+    justify-content: space-between;
+    width: 345px;
+    height: 50px;
+}
+
+.button-box a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    width: 150px;
+    height: 100%;
+    background: transparent;
+    border: 2px solid #00abf0;
+    border-radius: 8px;
+    color: #081b29;
+    text-decoration: none;
+    font-weight: 600px;
+    letter-spacing: 1px;
+    z-index: 1;
+    color: #00abf0;
+
+}
+
+.button-box a:nth-child(2) {
+    background: transparent;
+    color: #00abf0;
+}
+
+.home-sci {
+    position: absolute;
+    bottom: 0px;
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.home-sci a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    border: 2px solid #00abf0;
+    border-radius: 200%;
+    font-size: 18px;
+    text-decoration: none;
+    z-index: 1;
+    overflow: hidden;
+    transition: .1s;
+}
+
+.home-sci a:hover {
+    color: #081b29;
+}
+
+
+.home-sci a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #00abf0;
+    z-index: -1;
+    transition: .1s;
+}
+
+
+.home-sci a:hover::before {
+    width: 100%;
+}
+
+.contact {
+    background: url(home.jpg) no-repeat;
+    background-size: contain;
+    background-position: right;
+    height: 100vh;
+    align-items: center;
+    padding: 0 10%;
+    display: flex;
+}
+
+.container {
+    max-width: 450px;
+
+    margin: 6px;
+}
+
+
+
+.container h1 {
+    font-size: 27px;
+    font-weight: 500px;
+    color: #222;
+}
+
+.container h2 {
+    font-size: 23px;
+    color: #00abf0;
+}
+
+.container h3 {
+    font-size: 23px;
+    color: #00abf0;
+
+}
+
+.container p {
+    margin-top: 3px;
+    font-size: 21px;
+    color: white;
+
+}
+
+.container ul {
+    font-size: 21px;
+    margin-left: 0%;
+}
+
+.section {
+
+    display: flex;
+    background: url(home.jpg) no-repeat;
+    background-size: contain;
+    background-position: right;
+    height: 100vh;
+    align-items: center;
+    padding: 0 10%;
+    font-family: poppins sans-serif;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(autofit, minimax(280px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.project-card {
+    background: var(--bg-card);
+    padding: 0;
+    border-radius: 10px;
+    border: 1px solid #00abf0 var(--bg-card);
+}
+
+.project-card span {
+    font-size: 18px;
+    color: #00abf0;
+}
+
+.project-links {
+    margin-top: 1rem;
+}
+
+.btn-box {
+    display: flex;
+    justify-content: space-between;
+    width: 100px;
+    height: 0px;
+}
+
+.btn-box {
+    display: inline-block;
+
+    width: 200px;
+    height: 30px;
+}
+
+.btn-box a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    width: 80px;
+    height: 100%;
+    background: white;
+    border: 2px solid #00abf0;
+    border-radius: 8px;
+    color: #081b29;
+    text-decoration: none;
+    font-weight: 500px;
+    color: #222;
+    z-index: 1;
+    overflow: hidden;
+    transition: .1s;
+}
+
+
+.btn-box a:hover {
+    color: #00abf0;
+
+}
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 2rem;
+    font-size: 18px;
+    border-top: 1px solid #5e5858;
+}
+
+.footer home-sci {
+    position: absolute;
+    bottom: 10px;
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+}
